@@ -1941,7 +1941,7 @@ namespace p4g64.fogrestoration
             if (_configuration.HospitalENV_NightFog_002 == Config.ENVTypeA.P4)
             {
                 _PakEmulator.AddDirectory(Path.Combine(modDir, "ENVs/Inaba/NightFog/Hospital/002/PAK"));
-                // criFsApi.AddProbingPath(Path.Combine(modDir, "ENVs/Inaba/NightFog/Hospital/002/CriV2"));
+                criFsApi.AddProbingPath(Path.Combine(modDir, "ENVs/Inaba/NightFog/Hospital/002/CriV2"));
             }
             if (_configuration.HospitalENV_NightWinter_002 == Config.ENVTypeA.P4)
             {
