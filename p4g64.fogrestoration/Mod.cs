@@ -1957,7 +1957,7 @@ namespace p4g64.fogrestoration
             if (_configuration.HospitalENV_003 == Config.ENVTypeA.P4)
             {
                 _PakEmulator.AddDirectory(Path.Combine(modDir, "ENVs/Inaba/All/Hospital/003/PAK"));
-                // criFsApi.AddProbingPath(Path.Combine(modDir, "ENVs/Inaba/All/Hospital/003/CriV2"));
+                criFsApi.AddProbingPath(Path.Combine(modDir, "ENVs/Inaba/All/Hospital/003/CriV2"));
             }
             //if (_configuration.Texture_Hospital_003 == true)
             //{
