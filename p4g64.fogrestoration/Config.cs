@@ -3336,14 +3336,14 @@ namespace p4g64.fogrestoration.Configuration
         public bool PowerLinesTwitterLoves { get; set; } = false;
 
         [Category("Fields Imports and Other Models")]
-        [Display(Order = 702)]
+        [Display(Order = 703)]
         [DisplayName("Junes Lobby Reflection")]
         [Description("Adds Junes Lobby Reflections.")]
         [DefaultValue(false)]
         public bool JunesLobby { get; set; } = false;
 
         [Category("Fields Imports and Other Models")]
-        [Display(Order = 702)]
+        [Display(Order = 704)]
         [DisplayName("School Gate")]
         [Description("Adds School Gate wheel roller shit.")]
         [DefaultValue(false)]
@@ -3352,7 +3352,7 @@ namespace p4g64.fogrestoration.Configuration
         // Event ENV Toggles
 
         [Category("Event ENV Toggles")]
-        [Display(Order = 703)]
+        [Display(Order = 705)]
         [DisplayName("Gas Station Introduction")]
         [Description("Use modified P4 event files to change visuals for event specific ENVs." +
             "\nThis event has extra fog in P4 PS2 that is not present in P4G.")]
@@ -3360,7 +3360,7 @@ namespace p4g64.fogrestoration.Configuration
         public bool Event_E105_001 { get; set; } = true;
 
         [Category("Event ENV Toggles")]
-        [Display(Order = 704)]
+        [Display(Order = 706)]
         [DisplayName("Entering the Bedroom")]
         [Description("Use modified P4 event files to change visuals for event specific ENVs.\n\n" +
             "This event has a different fog transition at the beginning.")]
@@ -3368,7 +3368,7 @@ namespace p4g64.fogrestoration.Configuration
         public bool Event_E124_003 { get; set; } = true;
 
         [Category("Event ENV Toggles")]
-        [Display(Order = 705)]
+        [Display(Order = 707)]
         [DisplayName("Foggy Street Events")]
         [Description("Use modified P4 event files to change visuals for event specific ENVs.\n\n" +
             "These events have different fog, being more yellowish-green.")]
