@@ -2368,8 +2368,22 @@ namespace p4g64.fogrestoration
 
             if (_configuration.PowerLinesTwitterLoves)
 			{
-				criFsApi.AddProbingPath(Path.Combine(modDir, "Field", "TwitterPowerLine"));
+				criFsApi.AddProbingPath(Path.Combine(modDir, "Field", "TwitterPowerLine")); // textures go here
+                _PakEmulator.AddDirectory(Path.Combine(modDir, "Field/TwitterPowerline/PAK")); // I added the school rooftop in here too. Check out the winter rooftop (6, 19). They're floating but you kiiiinda can't tell. Maybe some specific event shows they're floating though.
             }
+
+            if (_configuration.JunesLobby)
+            {
+                criFsApi.AddProbingPath(Path.Combine(modDir, "Field", "Junes")); // textures go here
+                _PakEmulator.AddDirectory(Path.Combine(modDir, "Field/Junes/PAK"));
+            }
+
+            if (_configuration.GateKeep)
+            {
+                criFsApi.AddProbingPath(Path.Combine(modDir, "Field", "Gate")); // textures go here
+                _PakEmulator.AddDirectory(Path.Combine(modDir, "Field/Gate/PAK"));
+            }
+
 
 
 

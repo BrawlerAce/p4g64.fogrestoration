@@ -3335,6 +3335,20 @@ namespace p4g64.fogrestoration.Configuration
         [DefaultValue(false)]
         public bool PowerLinesTwitterLoves { get; set; } = false;
 
+        [Category("Fields Imports and Other Models")]
+        [Display(Order = 702)]
+        [DisplayName("Junes Lobby Reflection")]
+        [Description("Adds Junes Lobby Reflections.")]
+        [DefaultValue(false)]
+        public bool JunesLobby { get; set; } = false;
+
+        [Category("Fields Imports and Other Models")]
+        [Display(Order = 702)]
+        [DisplayName("School Gate")]
+        [Description("Adds School Gate wheel roller shit.")]
+        [DefaultValue(false)]
+        public bool GateKeep { get; set; } = false;
+
         // Event ENV Toggles
 
         [Category("Event ENV Toggles")]
