@@ -2381,7 +2381,7 @@ namespace p4g64.fogrestoration
             if (_configuration.GateKeep)
             {
                 criFsApi.AddProbingPath(Path.Combine(modDir, "Field", "Gate")); // textures go here
-                _PakEmulator.AddDirectory(Path.Combine(modDir, "Field/Gate/PAK"));
+                _PakEmulator.AddDirectory(Path.Combine(modDir, "Field/GateKeep/PAK"));
             }
 
 

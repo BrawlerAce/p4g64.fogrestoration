@@ -3332,22 +3332,22 @@ namespace p4g64.fogrestoration.Configuration
         [DisplayName("Power Lines")]
         [Description("Adds power line models to fields that had them in P4 but not P4G. yeah\n\n" +
             "Currently this breaks some road textures so it is disabled by default!")]
-        [DefaultValue(false)]
-        public bool PowerLinesTwitterLoves { get; set; } = false;
+        [DefaultValue(true)]
+        public bool PowerLinesTwitterLoves { get; set; } = true;
 
         [Category("Fields Imports and Other Models")]
         [Display(Order = 703)]
         [DisplayName("Junes Lobby Reflection")]
         [Description("Adds Junes Lobby Reflections.")]
-        [DefaultValue(false)]
-        public bool JunesLobby { get; set; } = false;
+        [DefaultValue(true)]
+        public bool JunesLobby { get; set; } = true;
 
         [Category("Fields Imports and Other Models")]
         [Display(Order = 704)]
         [DisplayName("School Gate")]
         [Description("Adds School Gate wheel roller shit.")]
-        [DefaultValue(false)]
-        public bool GateKeep { get; set; } = false;
+        [DefaultValue(true)]
+        public bool GateKeep { get; set; } = true;
 
         // Event ENV Toggles
 
